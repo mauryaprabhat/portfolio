@@ -8,13 +8,13 @@ My expertise spans **full-stack development**, **microservices architecture**, *
 ## 🛠️ Skills
 
 ### Languages
-- **C#**, **JavaScript**, **TypeScript**, **Python**, **SQL**
+- **C#**, **JavaScript**, **TypeScript**, **Python**, **SQL**.
 
 ### Technologies
-- **ASP.NET Core**, **EF Core**, **MS-SQL**, **MongoDB**
-- **Angular**, **Angular Material**
-- **Azure**, **Kubernetes**, **Docker**, **OpenShift**, **Helm**
-- **Git**, **Flask**, **Microservices**
+- **ASP.NET Core**, **EF Core**, **MS-SQL**, **MongoDB**.
+- **Angular**, **Angular Material**.
+- **Azure**, **Kubernetes**, **Docker**, **Azure DevOps**, **OpenShift**, **Helm**.
+- **Git**, **Flask**, **Microservices**.
 
 ---
 
@@ -32,7 +32,7 @@ My expertise spans **full-stack development**, **microservices architecture**, *
 
 - **ABB Genix Datalyzer:** Contributed to the architecture and development of a cloud-based **emission monitoring solution**. Created REST APIs with **.NET Core**, integrated **Azure SQL**, and achieved **93% test coverage** using **xUnit** and **MSTest**.  
 
-**Key Skills:** Azure · Angular · EF Core · .NET Core · ASP.NET Core · MongoDB · Docker · Kubernetes · OpenShift · Microservices · Full-Stack Development  
+**Key Skills:** Azure · Angular · EF Core · .NET Core · ASP.NET Core · MongoDB · Docker · Kubernetes · OpenShift · Microservices · Full-Stack Development.
 
 ---
 
@@ -45,7 +45,7 @@ My expertise spans **full-stack development**, **microservices architecture**, *
 - **Clinician Efficiency:** Streamlined clinical workflows by creating intuitive user interfaces for quick access to patient records and medication orders.  
 
 
-**Key Skills:** Azure · Angular · ASP.NET Core · TypeScript · Full-Stack Development  
+**Key Skills:** Azure · Angular · ASP.NET Core · TypeScript · Full-Stack Development.
 
 ---
 
@@ -58,7 +58,7 @@ My expertise spans **full-stack development**, **microservices architecture**, *
 - **Data Insights:** Built tools to manage users, devices, and reports while adhering to strict security and accessibility guidelines.  
 
 
-**Key Skills:** ASP.NET MVC · Azure · SharePoint · Full-Stack Development  
+**Key Skills:** ASP.NET MVC · Azure · SharePoint · Full-Stack Development. 
 
 ---
 
