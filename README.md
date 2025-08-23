@@ -22,6 +22,8 @@ My expertise spans **full-stack development**, **microservices architecture**, *
 
 ### **Sr. R&D Engineer (Lead Digital Software Engineer)**  
 **ABB – Bengaluru, KA** (July 2021 – Present)  
+- **Feature Assistant MCP Server:** Developed a Model Context Protocol (MCP) server using TypeScript and Node.js to provide developers with instant access to feature documentation directly within VS Code. The server exposes a set of tools for listing, searching, and processing documentation, with secure access managed through Azure Active Directory authentication.
+  
 - **Email Notification System:** Led the design and development of a microservices-based system to detect abnormal asset statuses and notify operators via email. Delivered a scalable solution deployed on **Docker** and **Kubernetes** in both on-premises and cloud environments, improving operational efficiency.  
 
 - **Predictive Maintenance Microservice:** Designed and implemented a microservice using **linear regression**, **ARIMA**, and **Savitzky–Golay** techniques to analyze time series data from electrical and rotating equipment in APM Predict. This reduced downtime and improved equipment reliability.  
