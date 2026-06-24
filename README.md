@@ -1,6 +1,6 @@
 # 🚀 Prabhat Maurya's Portfolio
 
-Welcome to my portfolio! I am a **Sr. R&D Engineer (Lead Digital Software Engineer)** with **9.5+ years of experience** in designing and implementing innovative software solutions.  
+Welcome to my portfolio! I am a **Sr. R&D Engineer (Lead Digital Software Engineer)** with **10+ years of experience** in designing and implementing innovative software solutions.  
 My expertise spans **full-stack development**, **microservices architecture**, **.NET Core**, **Angular**, and **cloud development & deployments**.
 
 ---
